@@ -1,0 +1,114 @@
+{
+  "BTC/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "33e0ffc8d8bb1569413c892566e0020b5b906dac22e03e8dfbc87eb56efd3b81",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/BTC_USDT.parquet",
+    "lignes": 20424,
+    "premiere": "2017-08-17 04:00:00+00:00"
+  },
+  "CHF=X": {
+    "derniere": "2026-12-15 00:00:00",
+    "empreinte_contenu": "672b32fe9f76905996bcf988a8d2641b27b1816dff5d7d45781127953c768a83",
+    "entrees_bloquees": false,
+    "fichier": "processed/reference_1d/CHF_X.parquet",
+    "lignes": 6044,
+    "premiere": "2003-09-17 00:00:00"
+  },
+  "DBC": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "a3b524218ccd08b93e09491ace0d784ad278963320b2974f9054ce5f43511f74",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/DBC.parquet",
+    "lignes": 5247,
+    "premiere": "2006-02-06 00:00:00"
+  },
+  "EEM": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "4049ed43957274fc791e9ae66b5b0679be8362c6dab16edd601e593d830e29af",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/EEM.parquet",
+    "lignes": 5956,
+    "premiere": "2003-04-14 00:00:00"
+  },
+  "EFA": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "8643e3a8caf96e56cc464c783c939afe1b301c18b6eedbbfbf9c0a9ac266d2f9",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/EFA.parquet",
+    "lignes": 6362,
+    "premiere": "2001-08-27 00:00:00"
+  },
+  "GLD": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "76460392e92e430ec8e71db3569246ba9903fe62f95576cadaa693bf39b1ff25",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/GLD.parquet",
+    "lignes": 5552,
+    "premiere": "2004-11-18 00:00:00"
+  },
+  "IEF": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "1cabd388c40e070b41091ad8bd26ac8f6af77907b57fc71a47d0d2c65bf5ec77",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/IEF.parquet",
+    "lignes": 6134,
+    "premiere": "2002-07-30 00:00:00"
+  },
+  "IWM": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "2e3dfda19386e5f4271ceb0b93d70f846374f05cc10723678c472019e8734ef5",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/IWM.parquet",
+    "lignes": 6677,
+    "premiere": "2000-05-26 00:00:00"
+  },
+  "QQQ": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "4b255156762804d5971981b8c40ffb5a85903b93606cdda9be9ca10fc19d084a",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/QQQ.parquet",
+    "lignes": 6985,
+    "premiere": "1999-03-10 00:00:00"
+  },
+  "SPY": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "214183b3af60afa49803741c027dc801ec24b2483eb027a5c83623e4d2a116ac",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/SPY.parquet",
+    "lignes": 8527,
+    "premiere": "1993-01-29 00:00:00"
+  },
+  "TLT": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "0343ff47cc0b3779210120ed02ec2c519d22914c348e9287baf2ff227296cf2c",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/TLT.parquet",
+    "lignes": 6134,
+    "premiere": "2002-07-30 00:00:00"
+  },
+  "VNQ": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "2047a8504b58449eee66d7fc57a198a52077e1990ad827c964ea3c8f9232dd2b",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/VNQ.parquet",
+    "lignes": 5588,
+    "premiere": "2004-09-29 00:00:00"
+  },
+  "XLE": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "3f1aba016fd801eee178e75e490e29abd2b6b9dc594e2232d624390f49bf3f17",
+    "entrees_bloquees": false,
+    "fichier": "processed/etf_1d/XLE.parquet",
+    "lignes": 7037,
+    "premiere": "1998-12-22 00:00:00"
+  },
+  "^IRX": {
+    "derniere": "2026-12-14 00:00:00",
+    "empreinte_contenu": "5a8a637e5fbd0966996b2842b3acc648599c9aca34b183e0510a3d4ea76c4783",
+    "entrees_bloquees": false,
+    "fichier": "processed/reference_1d/IDX_IRX.parquet",
+    "lignes": 14258,
+    "premiere": "1970-01-02 00:00:00"
+  }
+}

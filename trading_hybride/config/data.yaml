@@ -1,0 +1,42 @@
+# config/data.yaml - Section 3. Seuils écrits AVANT d'avoir regardé les données (2026-12-15).
+sources:
+  binance_archive:
+    base_url: https://data.binance.vision
+    listing_url: https://s3-ap-northeast-1.amazonaws.com/data.binance.vision
+    # api.binance.com renvoie HTTP 451 depuis l'environnement cloud (région restreinte) : non utilisé.
+  yahoo:
+    chart_url: https://query1.finance.yahoo.com/v8/finance/chart
+    user_agent: "Mozilla/5.0 (compatible; trading-hybride-research)"
+  # FRED et Stooq refusent les connexions depuis l'environnement cloud (vérifié 2026-12-15).
+  series_reference:
+    taux_sans_risque: {source: yahoo, symbole: "^IRX"}   # T-bill 13 semaines, taux d'escompte en %
+    usd_chf: {source: yahoo, symbole: "CHF=X"}           # CHF par USD
+
+disponibilite:
+  # délai entre la clôture d'une bougie et le moment où le backtest a le droit de l'utiliser
+  crypto_4h_minutes: 1
+  etf_1d_minutes: 15
+
+controles:
+  ecart_aberrant_log:            # |log(C_t / C_t-1)| au-delà = anomalie à examiner
+    crypto_4h: 0.25
+    etf_1d: 0.15
+  gap_ouverture_log:             # |log(O_t / C_t-1)| au-delà = anomalie à examiner
+    crypto_4h: 0.10
+    etf_1d: 0.15
+  serie_reference_ecart_log: 0.10   # USD/CHF : variation journalière
+
+univers_crypto:
+  date_reference: 2020-01-01
+  fenetre_jours: 30
+  taille: 10
+  quote: USDT
+  exclus_symboles_base: [BTC]
+  stablecoins: [USDC, TUSD, PAX, USDP, USDS, USDSB, BUSD, DAI, FDUSD, USDE, EUR, GBP, AUD, TRY, BKRW, IDRT, BIDR, BVND, NGN, RUB, UAH, ZAR, BRL, SUSD, UST, USTC, AEUR, EURI, XUSD]
+  suffixes_levier: [UP, DOWN, BULL, BEAR]
+
+total_return:
+  retenue_dividendes: 0.15
+
+controle_croise_spy:
+  ecart_annuel_max_points: 0.5     # porte 1, critère 4

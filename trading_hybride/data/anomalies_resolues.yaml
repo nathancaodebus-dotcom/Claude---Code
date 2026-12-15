@@ -1,0 +1,37 @@
+# Résolutions manuelles des anomalies (section 3.2). Aucune donnée brute n'est modifiée.
+# ACCEPTEE = examinée, la donnée reflète le marché ; EXCLUE = bougie retirée des données transformées.
+# [V] = constaté dans les données ; [S] = contexte de marché connu, non vérifié sur une source externe.
+# Examinées le 2026-12-15, avant tout backtest.
+
+# --- BTC/USDT 4h : 9 trous = plateforme à l'arrêt. [V] aucun saut de prix entre la dernière clôture
+#     avant et la première ouverture après (|log| <= 0,001 pour chacun). Pas de remplissage : les bougies
+#     manquantes n'ont pas existé. Indicateurs calculés sur les bougies existantes.
+- {actif: BTC/USDT, type: TROU, debut: '2017-09-06T16:00Z', fin: '2020-02-19T12:00Z', decision: ACCEPTEE,
+   justification: "9 arrêts de la plateforme Binance (dont ~30 h les 8-9 févr. 2018, maintenance [S]) ; [V] prix continu de part et d'autre de chaque trou"}
+- {actif: BTC/USDT, type: ECART_ABERRANT, debut: '2017-09-15T12:00Z', fin: '2017-09-15T12:00Z', decision: ACCEPTEE,
+   justification: "[V] rebond de 2871 à 3830 après une baisse de 3370 à 2919 sur les deux bougies précédentes, volume x2 ; [S] panique liée à l'interdiction chinoise des plateformes. Hors de toute fenêtre de test."}
+
+# --- ETF : séances extrêmes connues ; [V] OHLC cohérents, volumes non nuls, retour à des niveaux voisins les jours suivants.
+- {actif: QQQ, type: ECART_ABERRANT, debut: '2001-01-03', fin: '2001-01-03', decision: ACCEPTEE,
+   justification: "[S] baisse surprise des taux de la Fed, Nasdaq +14 % sur la séance"}
+- {actif: EEM, type: ECART_ABERRANT, debut: '2008-10-13', fin: '2008-10-28', decision: ACCEPTEE,
+   justification: "[S] krach d'octobre 2008, volatilité extrême des marchés émergents"}
+- {actif: VNQ, type: ECART_ABERRANT, debut: '2008-11-24', fin: '2008-12-11', decision: ACCEPTEE,
+   justification: "[S] crise financière 2008, immobilier coté"}
+- {actif: VNQ, type: ECART_ABERRANT, debut: '2020-03-16', fin: '2020-03-16', decision: ACCEPTEE,
+   justification: "[S] krach Covid du 16 mars 2020 (S&P 500 -12 %)"}
+- {actif: XLE, type: ECART_ABERRANT, debut: '2008-10-09', fin: '2008-10-15', decision: ACCEPTEE,
+   justification: "[S] krach d'octobre 2008"}
+- {actif: XLE, type: ECART_ABERRANT, debut: '2020-03-09', fin: '2020-03-18', decision: ACCEPTEE,
+   justification: "[S] guerre des prix du pétrole (9 mars 2020) et krach Covid"}
+- {actif: XLE, type: GAP_OUVERTURE, debut: '2020-03-09', fin: '2020-03-09', decision: ACCEPTEE,
+   justification: "[S] effondrement du pétrole le week-end du 7-8 mars 2020 ; [V] ouverture cohérente avec la clôture du jour"}
+
+# --- Séries de référence (taux sans risque, change) : valeurs manquantes les jours fériés propres à ces marchés.
+#     Traitement prévu en phase 2 : dernière valeur connue reportée (jamais une valeur future).
+- {actif: CHF=X, type: PRIX_NUL, debut: '2003-01-01', fin: '2026-12-31', decision: ACCEPTEE,
+   justification: "[V] 21 jours sans cotation (jours fériés, ex. 2025-01-01, 2025-12-25) ; retirés, report de la dernière valeur en phase 2"}
+- {actif: CHF=X, type: ECART_ABERRANT, debut: '2015-01-16', fin: '2015-01-16', decision: ACCEPTEE,
+   justification: "[S] abandon du taux plancher EUR/CHF par la BNS le 15 janvier 2015"}
+- {actif: ^IRX, type: PRIX_NUL, debut: '1970-01-01', fin: '2026-12-31', decision: ACCEPTEE,
+   justification: "[V] 102 jours sans valeur, essentiellement Columbus Day et Veterans Day (marché obligataire fermé, NYSE ouverte) ; report de la dernière valeur en phase 2"}

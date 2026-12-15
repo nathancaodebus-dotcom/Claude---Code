@@ -14,6 +14,7 @@ limites:
   correlation_seuil: 0.60
   correlation_fenetre_jours: 60
   correlation_facteur: 0.5        # risque du second trade divisé par deux
+  risque_ouvert_base: entree      # P17 (porte 0) : sum qte x max(0, entree - stop) + couts de sortie
 
 coupe_circuits:
   niveau_1:                       # perte journalière (24 h glissantes)

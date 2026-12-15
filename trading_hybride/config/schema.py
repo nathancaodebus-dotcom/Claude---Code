@@ -37,6 +37,7 @@ class Limites(_Strict):
     correlation_seuil: float = Field(gt=0, lt=1.0)
     correlation_fenetre_jours: int = Field(ge=20)
     correlation_facteur: float = Field(gt=0, le=1.0)
+    risque_ouvert_base: Literal["entree"]
 
 
 class Niveau1(_Strict):
@@ -296,6 +297,7 @@ class AppConfig(_Strict):
     budget: BudgetConfig
     backtest: BacktestConfig
     gates: GatesConfig
+    data: DataConfig
 
     @model_validator(mode="after")
     def _references_croisees(self) -> AppConfig:
@@ -307,8 +309,73 @@ class AppConfig(_Strict):
         for a in self.assets.trades:
             if a.broker is None or a.broker not in self.costs.par_broker:
                 e.append(f"{a.symbole} : broker sans coûts configurés ({a.broker})")
+        if self.data.total_return.retenue_dividendes != self.costs.par_broker["etf_us"].retenue_dividendes:
+            e.append("retenue sur dividendes différente entre data.yaml et costs.yaml")
         if self.costs.multiplicateur_test_stress != self.gates.porte_2["multiplicateur_couts_stress"]:
             e.append("multiplicateur de stress différent entre costs.yaml et gates.yaml")
         if e:
             raise ConfigIncoherente("; ".join(e))
         return self
+
+
+# --------------------------------------------------------------------------- données (3)
+class SourceBinance(_Strict):
+    base_url: str
+    listing_url: str
+
+
+class SourceYahoo(_Strict):
+    chart_url: str
+    user_agent: str
+
+
+class SerieRef(_Strict):
+    source: Literal["yahoo"]
+    symbole: str
+
+
+class Sources(_Strict):
+    binance_archive: SourceBinance
+    yahoo: SourceYahoo
+    series_reference: dict[str, SerieRef]
+
+
+class Disponibilite(_Strict):
+    crypto_4h_minutes: int = Field(ge=0)
+    etf_1d_minutes: int = Field(ge=0)
+
+
+class Controles(_Strict):
+    ecart_aberrant_log: dict[str, float]
+    gap_ouverture_log: dict[str, float]
+    serie_reference_ecart_log: float = Field(gt=0)
+
+
+class UniversCrypto(_Strict):
+    date_reference: dt.date
+    fenetre_jours: int = Field(ge=1)
+    taille: int = Field(ge=1)
+    quote: str
+    exclus_symboles_base: list[str]
+    stablecoins: list[str]
+    suffixes_levier: list[str]
+
+
+class TotalReturn(_Strict):
+    retenue_dividendes: Fraction = Field(ge=0, lt=1)
+
+
+class ControleCroise(_Strict):
+    ecart_annuel_max_points: float = Field(gt=0)
+
+
+class DataConfig(_Strict):
+    sources: Sources
+    disponibilite: Disponibilite
+    controles: Controles
+    univers_crypto: UniversCrypto
+    total_return: TotalReturn
+    controle_croise_spy: ControleCroise
+
+
+AppConfig.model_rebuild()

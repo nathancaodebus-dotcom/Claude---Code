@@ -1,0 +1,1190 @@
+{
+ "anomalies": [
+  {
+   "actif": "BTC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2017-09-15T12:00:00+00:00",
+   "fin": "2017-09-15T12:00:00+00:00",
+   "detail": "log-rendement clôture +0.272",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2017-09-06T16:00:00+00:00",
+   "fin": "2017-09-06T16:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2018-02-08T04:00:00+00:00",
+   "fin": "2018-02-09T04:00:00+00:00",
+   "detail": "7 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BTC/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "QQQ",
+   "type": "ECART_ABERRANT",
+   "debut": "2001-01-03T00:00:00+00:00",
+   "fin": "2001-01-03T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.156",
+   "resolue": true
+  },
+  {
+   "actif": "EEM",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-10-13T00:00:00+00:00",
+   "fin": "2008-10-13T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.205",
+   "resolue": true
+  },
+  {
+   "actif": "EEM",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-10-15T00:00:00+00:00",
+   "fin": "2008-10-15T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.176",
+   "resolue": true
+  },
+  {
+   "actif": "EEM",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-10-28T00:00:00+00:00",
+   "fin": "2008-10-28T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.190",
+   "resolue": true
+  },
+  {
+   "actif": "VNQ",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-11-24T00:00:00+00:00",
+   "fin": "2008-11-24T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.157",
+   "resolue": true
+  },
+  {
+   "actif": "VNQ",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-12-01T00:00:00+00:00",
+   "fin": "2008-12-01T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.217",
+   "resolue": true
+  },
+  {
+   "actif": "VNQ",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-12-11T00:00:00+00:00",
+   "fin": "2008-12-11T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.154",
+   "resolue": true
+  },
+  {
+   "actif": "VNQ",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-16T00:00:00+00:00",
+   "fin": "2020-03-16T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.195",
+   "resolue": true
+  },
+  {
+   "actif": "XLE",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-10-09T00:00:00+00:00",
+   "fin": "2008-10-09T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.155",
+   "resolue": true
+  },
+  {
+   "actif": "XLE",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-10-13T00:00:00+00:00",
+   "fin": "2008-10-13T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.153",
+   "resolue": true
+  },
+  {
+   "actif": "XLE",
+   "type": "ECART_ABERRANT",
+   "debut": "2008-10-15T00:00:00+00:00",
+   "fin": "2008-10-15T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.156",
+   "resolue": true
+  },
+  {
+   "actif": "XLE",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-09T00:00:00+00:00",
+   "fin": "2020-03-09T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.225",
+   "resolue": true
+  },
+  {
+   "actif": "XLE",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-18T00:00:00+00:00",
+   "fin": "2020-03-18T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.155",
+   "resolue": true
+  },
+  {
+   "actif": "XLE",
+   "type": "GAP_OUVERTURE",
+   "debut": "2020-03-09T00:00:00+00:00",
+   "fin": "2020-03-09T00:00:00+00:00",
+   "detail": "log-écart ouverture/clôture précédente -0.192",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1970-02-12T00:00:00+00:00",
+   "fin": "1970-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1970-10-12T00:00:00+00:00",
+   "fin": "1970-10-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1970-11-03T00:00:00+00:00",
+   "fin": "1970-11-03T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1970-11-11T00:00:00+00:00",
+   "fin": "1970-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1971-02-12T00:00:00+00:00",
+   "fin": "1971-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1971-10-11T00:00:00+00:00",
+   "fin": "1971-10-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1971-10-25T00:00:00+00:00",
+   "fin": "1971-10-25T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1971-11-02T00:00:00+00:00",
+   "fin": "1971-11-02T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1972-10-09T00:00:00+00:00",
+   "fin": "1972-10-09T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1972-10-23T00:00:00+00:00",
+   "fin": "1972-10-23T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1973-02-12T00:00:00+00:00",
+   "fin": "1973-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1973-10-08T00:00:00+00:00",
+   "fin": "1973-10-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1973-10-22T00:00:00+00:00",
+   "fin": "1973-10-22T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1973-11-06T00:00:00+00:00",
+   "fin": "1973-11-06T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1973-12-24T00:00:00+00:00",
+   "fin": "1973-12-24T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1974-02-12T00:00:00+00:00",
+   "fin": "1974-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1974-10-14T00:00:00+00:00",
+   "fin": "1974-10-14T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1974-11-05T00:00:00+00:00",
+   "fin": "1974-11-05T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1974-11-11T00:00:00+00:00",
+   "fin": "1974-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1975-02-12T00:00:00+00:00",
+   "fin": "1975-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1975-10-13T00:00:00+00:00",
+   "fin": "1975-10-13T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1975-11-04T00:00:00+00:00",
+   "fin": "1975-11-04T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1975-11-11T00:00:00+00:00",
+   "fin": "1975-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1976-02-12T00:00:00+00:00",
+   "fin": "1976-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1976-10-11T00:00:00+00:00",
+   "fin": "1976-10-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1976-11-11T00:00:00+00:00",
+   "fin": "1976-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1977-10-10T00:00:00+00:00",
+   "fin": "1977-10-10T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1977-11-08T00:00:00+00:00",
+   "fin": "1977-11-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1977-11-11T00:00:00+00:00",
+   "fin": "1977-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1978-02-13T00:00:00+00:00",
+   "fin": "1978-02-13T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1978-05-30T00:00:00+00:00",
+   "fin": "1978-05-30T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1978-10-09T00:00:00+00:00",
+   "fin": "1978-10-09T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1978-11-07T00:00:00+00:00",
+   "fin": "1978-11-07T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1979-02-12T00:00:00+00:00",
+   "fin": "1979-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1979-05-30T00:00:00+00:00",
+   "fin": "1979-05-30T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1979-10-08T00:00:00+00:00",
+   "fin": "1979-10-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1979-11-06T00:00:00+00:00",
+   "fin": "1979-11-06T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1979-11-12T00:00:00+00:00",
+   "fin": "1979-11-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1980-02-12T00:00:00+00:00",
+   "fin": "1980-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1980-10-13T00:00:00+00:00",
+   "fin": "1980-10-13T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1980-11-11T00:00:00+00:00",
+   "fin": "1980-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1981-02-12T00:00:00+00:00",
+   "fin": "1981-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1981-10-12T00:00:00+00:00",
+   "fin": "1981-10-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1981-11-03T00:00:00+00:00",
+   "fin": "1981-11-03T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1981-11-11T00:00:00+00:00",
+   "fin": "1981-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1982-02-12T00:00:00+00:00",
+   "fin": "1982-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1982-10-11T00:00:00+00:00",
+   "fin": "1982-10-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1982-11-02T00:00:00+00:00",
+   "fin": "1982-11-02T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1982-11-11T00:00:00+00:00",
+   "fin": "1982-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1983-10-10T00:00:00+00:00",
+   "fin": "1983-10-10T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1983-11-08T00:00:00+00:00",
+   "fin": "1983-11-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1983-11-11T00:00:00+00:00",
+   "fin": "1983-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1984-02-13T00:00:00+00:00",
+   "fin": "1984-02-13T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1984-10-08T00:00:00+00:00",
+   "fin": "1984-10-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1984-11-06T00:00:00+00:00",
+   "fin": "1984-11-06T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1984-11-12T00:00:00+00:00",
+   "fin": "1984-11-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1985-01-21T00:00:00+00:00",
+   "fin": "1985-01-21T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1985-02-12T00:00:00+00:00",
+   "fin": "1985-02-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1985-10-14T00:00:00+00:00",
+   "fin": "1985-10-14T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1985-11-11T00:00:00+00:00",
+   "fin": "1985-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1986-01-20T00:00:00+00:00",
+   "fin": "1986-01-20T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1986-10-13T00:00:00+00:00",
+   "fin": "1986-10-13T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1986-11-11T00:00:00+00:00",
+   "fin": "1986-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1987-01-19T00:00:00+00:00",
+   "fin": "1987-01-19T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1987-10-12T00:00:00+00:00",
+   "fin": "1987-10-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1987-11-11T00:00:00+00:00",
+   "fin": "1987-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1988-01-18T00:00:00+00:00",
+   "fin": "1988-01-18T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1988-10-10T00:00:00+00:00",
+   "fin": "1988-10-10T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1988-11-11T00:00:00+00:00",
+   "fin": "1988-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1989-01-16T00:00:00+00:00",
+   "fin": "1989-01-16T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1989-10-09T00:00:00+00:00",
+   "fin": "1989-10-09T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1990-01-15T00:00:00+00:00",
+   "fin": "1990-01-15T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1990-10-08T00:00:00+00:00",
+   "fin": "1990-10-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1990-11-12T00:00:00+00:00",
+   "fin": "1990-11-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1991-01-21T00:00:00+00:00",
+   "fin": "1991-01-21T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1991-10-14T00:00:00+00:00",
+   "fin": "1991-10-14T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1991-11-11T00:00:00+00:00",
+   "fin": "1991-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1992-01-20T00:00:00+00:00",
+   "fin": "1992-01-20T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1992-10-12T00:00:00+00:00",
+   "fin": "1992-10-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1992-11-11T00:00:00+00:00",
+   "fin": "1992-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1993-01-18T00:00:00+00:00",
+   "fin": "1993-01-18T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1993-10-11T00:00:00+00:00",
+   "fin": "1993-10-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1993-11-11T00:00:00+00:00",
+   "fin": "1993-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1994-01-17T00:00:00+00:00",
+   "fin": "1994-01-17T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1994-10-10T00:00:00+00:00",
+   "fin": "1994-10-10T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1995-10-09T00:00:00+00:00",
+   "fin": "1995-10-09T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1996-01-15T00:00:00+00:00",
+   "fin": "1996-01-15T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1996-10-14T00:00:00+00:00",
+   "fin": "1996-10-14T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1996-11-11T00:00:00+00:00",
+   "fin": "1996-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1997-01-20T00:00:00+00:00",
+   "fin": "1997-01-20T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1997-10-13T00:00:00+00:00",
+   "fin": "1997-10-13T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1997-11-11T00:00:00+00:00",
+   "fin": "1997-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1998-10-12T00:00:00+00:00",
+   "fin": "1998-10-12T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1998-11-11T00:00:00+00:00",
+   "fin": "1998-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1999-10-11T00:00:00+00:00",
+   "fin": "1999-10-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "1999-11-11T00:00:00+00:00",
+   "fin": "1999-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "2003-11-11T00:00:00+00:00",
+   "fin": "2003-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "2005-10-10T00:00:00+00:00",
+   "fin": "2005-10-10T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "2005-11-11T00:00:00+00:00",
+   "fin": "2005-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "2006-10-09T00:00:00+00:00",
+   "fin": "2006-10-09T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "2010-10-11T00:00:00+00:00",
+   "fin": "2010-10-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "^IRX",
+   "type": "PRIX_NUL",
+   "debut": "2016-11-11T00:00:00+00:00",
+   "fin": "2016-11-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "ECART_ABERRANT",
+   "debut": "2015-01-16T00:00:00+00:00",
+   "fin": "2015-01-16T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.176",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2004-10-28T00:00:00+00:00",
+   "fin": "2004-10-28T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2005-09-21T00:00:00+00:00",
+   "fin": "2005-09-21T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2007-09-10T00:00:00+00:00",
+   "fin": "2007-09-10T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2007-11-26T00:00:00+00:00",
+   "fin": "2007-11-26T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2007-12-18T00:00:00+00:00",
+   "fin": "2007-12-18T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2008-04-01T00:00:00+00:00",
+   "fin": "2008-04-01T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2008-05-01T00:00:00+00:00",
+   "fin": "2008-05-01T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2008-07-01T00:00:00+00:00",
+   "fin": "2008-07-01T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2011-04-15T00:00:00+00:00",
+   "fin": "2011-04-15T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2012-01-27T00:00:00+00:00",
+   "fin": "2012-01-27T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2012-01-31T00:00:00+00:00",
+   "fin": "2012-01-31T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2012-12-04T00:00:00+00:00",
+   "fin": "2012-12-04T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2013-10-08T00:00:00+00:00",
+   "fin": "2013-10-08T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2017-07-11T00:00:00+00:00",
+   "fin": "2017-07-11T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2017-11-16T00:00:00+00:00",
+   "fin": "2017-11-16T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2019-05-22T00:00:00+00:00",
+   "fin": "2019-05-22T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2025-01-01T00:00:00+00:00",
+   "fin": "2025-01-01T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2025-04-18T00:00:00+00:00",
+   "fin": "2025-04-18T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2025-04-21T00:00:00+00:00",
+   "fin": "2025-04-21T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2025-12-25T00:00:00+00:00",
+   "fin": "2025-12-25T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  },
+  {
+   "actif": "CHF=X",
+   "type": "PRIX_NUL",
+   "debut": "2026-01-01T00:00:00+00:00",
+   "fin": "2026-01-01T00:00:00+00:00",
+   "detail": "valeur manquante",
+   "resolue": true
+  }
+ ],
+ "non_resolues": 0,
+ "actifs_bloques": []
+}

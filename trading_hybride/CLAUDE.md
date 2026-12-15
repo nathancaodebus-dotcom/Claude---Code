@@ -4,8 +4,8 @@ Stratégie quantitative déterministe, avec un LLM qui sert seulement de filtre 
 Chaque brique doit prouver son utilité avant que la suivante soit construite.
 La préservation du capital et l'honnêteté des mesures passent avant la performance affichée.
 
-**Phase en cours : PHASE 0 (cadrage). Porte 0 non validée.**
-Tant que la porte 0 n'est pas validée par écrit, n'écrire aucun code de données, de stratégie, d'agent ni d'exécution.
+**Phase en cours : PHASE 1 (données).** Porte 0 validée le 2026-12-15 (`docs/rapports_portes/porte_0.md`).
+Tant que la porte 1 n'est pas validée par écrit, n'écrire aucun code de stratégie, de backtest, d'agent ni d'exécution.
 
 ## Façon de travailler
 - Le projet avance par phases. Chaque phase finit par une PORTE : s'arrêter, présenter les résultats, attendre une validation écrite.
@@ -66,5 +66,14 @@ Critères d'abandon : 3 hypothèses rejetées, niveau 4 atteint, ou coût annuel
 python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'
 .venv/bin/python -m config.loader      # valide la configuration et affiche son empreinte
 .venv/bin/pytest                       # tests
-.venv/bin/ruff check . && .venv/bin/mypy config
+.venv/bin/ruff check . && .venv/bin/mypy config data_engine
+.venv/bin/python -m data_engine.pipeline telecharger   # bruts immuables (Binance archives, Yahoo)
+.venv/bin/python -m data_engine.pipeline construire    # contrôles qualité + data/processed + empreintes
+.venv/bin/python -m data_engine.pipeline verifier      # empreintes des bruts
 ```
+
+## Données (phase 1)
+- `data/raw/` (hors Git) : octets reçus, lecture seule, jamais réécrits. `data/manifest/*.jsonl` (versionné) : SHA-256, URL, date.
+- `data/anomalies_resolues.yaml` : seule façon de lever une anomalie, toujours justifiée. Aucune correction silencieuse.
+- Binance : archives data.binance.vision (l'API renvoie 451 depuis le cloud). Horodatages en µs depuis 2025.
+- Yahoo : `close` ajusté des splits seulement ; le rendement total est recalculé avec dividendes nets de 15 %.

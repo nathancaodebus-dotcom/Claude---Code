@@ -1,6 +1,6 @@
 # config/backtest.yaml - Section 4.3.
 walk_forward:
-  crypto: {apprentissage_mois: 24, test_mois: 6, pas_mois: 6, premier_test_min: 2019-08-01}
+  crypto: {apprentissage_mois: 24, test_mois: 6, pas_mois: 6, premier_test_min: 2020-03-01}   # P4, porte 0
   etf:    {apprentissage_mois: 60, test_mois: 12, pas_mois: 12}
   frontiere: cloture_forcee          # cloture_forcee | purge
   critere_selection_apprentissage: esperance_nette_r   # fixé AVANT les tests (voir P5)

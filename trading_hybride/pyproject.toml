@@ -20,9 +20,13 @@ data = [
     "pandas==3.1.2",
     "pyarrow==26.0.1",
     "duckdb==2.0.1",
-    "ccxt==4.5.97",
-    "yfinance==1.8.0",
+    "requests==2.34.2",
     "exchange-calendars==4.13.4",
+]
+# Phase 3 et suivantes - temps réel et brokers (ccxt : l'API Binance renvoie 451 depuis le cloud,
+# les données historiques viennent des archives data.binance.vision)
+live = [
+    "ccxt==4.5.97",
 ]
 # Phase 2 - Backtest, statistiques, rapport HTML
 backtest = [
@@ -40,6 +44,8 @@ dev = [
     "ruff==0.17.7",
     "mypy==2.4.1",
     "types-PyYAML==6.0.12.20261206",
+    "types-requests==2.33.0.20261030",
+    "pandas-stubs==3.1.2.261202",
 ]
 
 [tool.setuptools.packages.find]
@@ -63,3 +69,13 @@ target-version = "py312"
 python_version = "3.12"
 strict = true
 plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["exchange_calendars.*"]
+ignore_missing_imports = true
+
+# pandas-stubs : surcharges imprécises sur Index/Series (Index générique, retours numpy).
+# Le typage strict reste actif ; seules ces catégories, propres aux stubs pandas, sont tolérées.
+[[tool.mypy.overrides]]
+module = ["data_engine.*"]
+disable_error_code = ["no-any-return", "attr-defined", "arg-type", "type-var", "call-overload", "unused-ignore"]

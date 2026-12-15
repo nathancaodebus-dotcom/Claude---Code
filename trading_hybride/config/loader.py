@@ -18,7 +18,7 @@ import yaml
 from config.schema import AppConfig, ConfigIncoherente
 
 CONFIG_DIR = Path(__file__).resolve().parent
-FICHIERS = ("risk", "costs", "strategy", "assets", "models", "budget", "backtest", "gates")
+FICHIERS = ("risk", "costs", "strategy", "assets", "models", "budget", "backtest", "gates", "data")
 VAR_LIVE = "TRADING_LIVE_CONFIRM"
 
 
