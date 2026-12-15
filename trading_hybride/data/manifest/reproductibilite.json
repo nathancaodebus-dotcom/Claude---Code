@@ -1,0 +1,58 @@
+{
+ "SPY": {
+  "identique": true,
+  "seances": 8526
+ },
+ "QQQ": {
+  "identique": true,
+  "seances": 6984
+ },
+ "IWM": {
+  "identique": true,
+  "seances": 6676
+ },
+ "EFA": {
+  "identique": true,
+  "seances": 6361
+ },
+ "EEM": {
+  "identique": true,
+  "seances": 5955
+ },
+ "TLT": {
+  "identique": true,
+  "seances": 6133
+ },
+ "IEF": {
+  "identique": true,
+  "seances": 6133
+ },
+ "GLD": {
+  "identique": true,
+  "seances": 5551
+ },
+ "DBC": {
+  "identique": true,
+  "seances": 5246
+ },
+ "VNQ": {
+  "identique": true,
+  "seances": 5587
+ },
+ "XLE": {
+  "identique": true,
+  "seances": 7036
+ },
+ "^IRX": {
+  "identique": true,
+  "seances": 14359
+ },
+ "CHF=X": {
+  "identique": true,
+  "seances": 6064
+ },
+ "binance_archive": {
+  "fichiers_retelecharges": 1204,
+  "differents": []
+ }
+}

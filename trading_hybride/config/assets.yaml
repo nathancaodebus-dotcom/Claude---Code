@@ -15,28 +15,29 @@ panier_observation:
     paires retirées depuis. Calculé en phase 1 à partir des archives, pas de mémoire.
   date_reference_crypto: 2020-01-01   # A VALIDER (voir docs/points_ouverts_phase0.md, P11)
   crypto:                              # résultat de la règle (rang 1 à 10 des éligibles)
-    - {symbole: ETH/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: MATIC/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: BNB/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: TRX/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: XRP/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: EOS/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: BCH/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: LTC/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: VET/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
-    - {symbole: LINK/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    # date_cotation = première bougie de la paire */USDT dans les archives Binance (lue dans les données)
+    - {symbole: ETH/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2017-08-17}
+    - {symbole: MATIC/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2019-04-26}  # dernière bougie 2024-09-10 : retirée de la cote
+    - {symbole: BNB/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2017-11-06}
+    - {symbole: TRX/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2018-06-11}
+    - {symbole: XRP/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2018-05-04}
+    - {symbole: EOS/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2018-05-28}  # dernière bougie 2025-05-26 : retirée de la cote
+    - {symbole: BCH/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2019-11-28}
+    - {symbole: LTC/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2017-12-13}
+    - {symbole: VET/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2018-07-25}
+    - {symbole: LINK/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: 2019-01-16}
   etf:
-    # Proposition : classes d'actifs larges et liquides, cotées avant 2008 (à vérifier).
-    - {symbole: QQQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: IWM, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: EFA, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: EEM, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: TLT, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: IEF, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: GLD, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: DBC, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: VNQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
-    - {symbole: XLE, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    # Classes d'actifs larges. date_cotation = première séance disponible chez Yahoo (lue dans les données).
+    - {symbole: QQQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 1999-03-10}
+    - {symbole: IWM, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2000-05-26}
+    - {symbole: EFA, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2001-08-27}
+    - {symbole: EEM, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2003-04-14}
+    - {symbole: TLT, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2002-07-30}
+    - {symbole: IEF, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2002-07-30}
+    - {symbole: GLD, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2004-11-18}
+    - {symbole: DBC, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2006-02-06}
+    - {symbole: VNQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 2004-09-29}
+    - {symbole: XLE, classe: etf, profil: etf_1d, source: yahoo, date_cotation: 1998-12-22}
 
 references:
   taux_sans_risque: {serie: "T-bill US 3 mois", source: null}   # source à valider (P9)
