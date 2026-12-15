@@ -127,7 +127,8 @@ def _construire_crypto(cfg: AppConfig, store: RawStore, sym: str, instant: pd.Ti
     fin_attendue = min(brut.index.max(), instant - calendars.DUREE_4H)
     attendu = calendars.grille_crypto(brut.index.min(), fin_attendue)
     anomalies = quality.controler(sym, brut, attendu, seuil_ecart=c.ecart_aberrant_log["crypto_4h"],
-                                  seuil_gap=c.gap_ouverture_log["crypto_4h"], instant_reference=instant,
+                                  seuil_gap=c.gap_ouverture_log["crypto_4h"],
+                                  seuil_meche=c.meche_aberrante_log["crypto_4h"], instant_reference=instant,
                                   pas=calendars.DUREE_4H)
     return _nettoyer(brut, anomalies, resolutions, instant), anomalies
 
@@ -153,7 +154,8 @@ def _construire_etf(cfg: AppConfig, store: RawStore, sym: str, resolutions: list
         return propre, anomalies, instant
     seances = calendars.seances_nyse(df.index.min(), df.index.max())
     anomalies = quality.controler(sym, df, seances, seuil_ecart=c.ecart_aberrant_log["etf_1d"],
-                                  seuil_gap=c.gap_ouverture_log["etf_1d"], instant_reference=instant, pas=None)
+                                  seuil_gap=c.gap_ouverture_log["etf_1d"], seuil_meche=c.meche_aberrante_log["etf_1d"],
+                                  instant_reference=instant, pas=None)
     propre = _nettoyer(df, anomalies, resolutions, instant)
     propre["indice_rt"] = indice_rendement_total(propre["close"], propre["dividend"],
                                                  cfg.data.total_return.retenue_dividendes)

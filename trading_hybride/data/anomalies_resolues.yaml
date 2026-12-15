@@ -6,8 +6,24 @@
 # --- BTC/USDT 4h : 9 trous = plateforme à l'arrêt. [V] aucun saut de prix entre la dernière clôture
 #     avant et la première ouverture après (|log| <= 0,001 pour chacun). Pas de remplissage : les bougies
 #     manquantes n'ont pas existé. Indicateurs calculés sur les bougies existantes.
-- {actif: BTC/USDT, type: TROU, debut: '2017-09-06T16:00Z', fin: '2020-02-19T12:00Z', decision: ACCEPTEE,
-   justification: "9 arrêts de la plateforme Binance (dont ~30 h les 8-9 févr. 2018, maintenance [S]) ; [V] prix continu de part et d'autre de chaque trou"}
+- {actif: '*', type: TROU, debut: '2017-09-06T16:00Z', fin: '2017-09-06T16:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2018-02-08T04:00Z', fin: '2018-02-09T04:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2018-06-26T04:00Z', fin: '2018-06-26T08:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2018-07-04T04:00Z', fin: '2018-07-04T04:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2018-11-14T04:00Z', fin: '2018-11-14T04:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2019-03-12T04:00Z', fin: '2019-03-12T04:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2019-05-15T04:00Z', fin: '2019-05-15T08:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2019-08-15T04:00Z', fin: '2019-08-15T04:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
+- {actif: '*', type: TROU, debut: '2020-02-19T12:00Z', fin: '2020-02-19T12:00Z', decision: ACCEPTEE,
+   justification: "arrêt de toute la plateforme Binance (mêmes bougies manquantes sur toutes les paires) ; [V] |log(ouverture après / clôture avant)| < 0,02 pour chaque paire"}
 - {actif: BTC/USDT, type: ECART_ABERRANT, debut: '2017-09-15T12:00Z', fin: '2017-09-15T12:00Z', decision: ACCEPTEE,
    justification: "[V] rebond de 2871 à 3830 après une baisse de 3370 à 2919 sur les deux bougies précédentes, volume x2 ; [S] panique liée à l'interdiction chinoise des plateformes. Hors de toute fenêtre de test."}
 
@@ -35,3 +51,35 @@
    justification: "[S] abandon du taux plancher EUR/CHF par la BNS le 15 janvier 2015"}
 - {actif: ^IRX, type: PRIX_NUL, debut: '1970-01-01', fin: '2026-12-31', decision: ACCEPTEE,
    justification: "[V] 102 jours sans valeur, essentiellement Columbus Day et Veterans Day (marché obligataire fermé, NYSE ouverte) ; report de la dernière valeur en phase 2"}
+
+# --- Panier crypto (examiné le 2026-12-15). [V] = constaté dans les données (volume, retour des prix).
+- {actif: '*', type: ECART_ABERRANT, debut: '2020-03-12T00:00Z', fin: '2020-03-13T00:00Z', decision: ACCEPTEE,
+   justification: "[V] baisse simultanée de toutes les paires, volumes 2 à 9 fois la médiane ; [S] krach Covid du 12 mars 2020"}
+- {actif: '*', type: MECHE_ABERRANTE, debut: '2021-05-19T12:00Z', fin: '2021-05-19T12:00Z', decision: ACCEPTEE,
+   justification: "[V] mèche basse simultanée sur MATIC, EOS, BCH, VET ; [S] krach crypto du 19 mai 2021"}
+- {actif: '*', type: ECART_ABERRANT, debut: '2025-10-10T20:00Z', fin: '2025-10-10T20:00Z', decision: ACCEPTEE,
+   justification: "[V] baisse simultanée, volumes 29 à 37 fois la médiane ; [S] liquidations massives du 10 octobre 2025"}
+- {actif: '*', type: MECHE_ABERRANTE, debut: '2025-10-10T20:00Z', fin: '2025-10-10T20:00Z', decision: ACCEPTEE,
+   justification: "[V] mèches basses simultanées (XRP, LTC, VET, LINK) de -48 % à -78 % ; [S] liquidations massives du 10 octobre 2025"}
+- {actif: LINK/USDT, type: MECHE_ABERRANTE, debut: '2020-03-12T08:00Z', fin: '2020-03-12T08:00Z', decision: ACCEPTEE,
+   justification: "[V] plus bas 0,0001 pour un prix ~3 (log -10) pendant le krach du 12 mars 2020 : transaction réelle sur un carnet vide ou erreur, invérifiable. Gardée par prudence (un stop serait déclenché, défavorable à la stratégie). Le prix d'exécution d'un stop sur cette bougie n'est pas lisible dans la mèche : voir rapport de porte 1, décision D2."}
+- {actif: '*', type: MECHE_ABERRANTE, debut: '2017-11-06T00:00Z', fin: '2019-04-26T12:00Z', decision: ACCEPTEE,
+   justification: "[V] premières bougies après la cotation (BNB 2017-11-06, XRP 2018-05-04, MATIC 2019-04-26) et BNB 2018-01-16 : marché naissant ; toutes pendant l'échauffement de l'EMA 1200, aucune décision possible"}
+- {actif: '*', type: GAP_OUVERTURE, debut: '2017-08-22T04:00Z', fin: '2017-11-06T04:00Z', decision: ACCEPTEE,
+   justification: "[V] ETH 2017-08-22 (ouverture 144 pour clôture précédente 280, puis retour à 300 dans la bougie) et BNB au premier jour de cotation : marché naissant, pendant l'échauffement de l'EMA 1200"}
+- {actif: ETH/USDT, type: ECART_ABERRANT, debut: '2017-09-15T12:00Z', fin: '2017-09-15T12:00Z', decision: ACCEPTEE,
+   justification: "[V] même rebond que BTC sur la même bougie, volume x4,6 ; échauffement"}
+- {actif: MATIC/USDT, type: ECART_ABERRANT, debut: '2019-05-21T00:00Z', fin: '2019-12-10T00:00Z', decision: ACCEPTEE,
+   justification: "[V] petite capitalisation récemment cotée, volumes 2 à 29 fois la médiane ; 2019-12-10 : -50 %, volume x29 ; [S] effondrement de MATIC du 10 déc. 2019. Pendant l'échauffement ou l'apprentissage"}
+- {actif: MATIC/USDT, type: MECHE_ABERRANTE, debut: '2019-12-10T00:00Z', fin: '2019-12-10T00:00Z', decision: ACCEPTEE,
+   justification: "[V] même bougie que l'écart de clôture ci-dessus, volume x29"}
+- {actif: TRX/USDT, type: ECART_ABERRANT, debut: '2024-12-03T20:00Z', fin: '2024-12-03T20:00Z', decision: ACCEPTEE,
+   justification: "[V] +42 %, volume x23, niveau conservé ensuite (-10 % la bougie suivante) ; [S] envolée de TRX début déc. 2024"}
+- {actif: XRP/USDT, type: ECART_ABERRANT, debut: '2020-12-24T20:00Z', fin: '2023-07-13T16:00Z', decision: ACCEPTEE,
+   justification: "[V] trois mouvements (2020-12-24, 2021-02-01, 2023-07-13) avec volumes 5 à 41 fois la médiane et niveaux conservés ; [S] procès SEC, pompage de févr. 2021, jugement Ripple du 13 juil. 2023"}
+- {actif: EOS/USDT, type: ECART_ABERRANT, debut: '2021-05-11T12:00Z', fin: '2021-05-11T12:00Z', decision: ACCEPTEE,
+   justification: "[V] +43 %, volume x5, niveau conservé ensuite"}
+- {actif: VET/USDT, type: ECART_ABERRANT, debut: '2019-06-25T00:00Z', fin: '2019-06-25T00:00Z', decision: ACCEPTEE,
+   justification: "[V] +51 %, volume x8,5, niveau largement conservé ; pendant l'échauffement"}
+- {actif: LINK/USDT, type: ECART_ABERRANT, debut: '2019-06-13T16:00Z', fin: '2019-06-13T16:00Z', decision: ACCEPTEE,
+   justification: "[V] +59 %, volume x60, niveau conservé (+4 % ensuite) ; [S] annonce Google Cloud / Chainlink, juin 2019 ; pendant l'échauffement"}

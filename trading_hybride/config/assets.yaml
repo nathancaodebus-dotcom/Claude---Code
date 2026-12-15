@@ -8,13 +8,23 @@ trades:
   - {symbole: SPY, classe: etf, profil: etf_1d, source: yahoo, broker: etf_us}
 
 panier_observation:
-  gele_le: null
+  gele_le: 2026-12-15   # règle P11 appliquée mécaniquement (docs/univers/panier_crypto_classement.csv) ; confirmation à la porte 1
   regle_selection_crypto: >-
     10 paires spot */USDT les plus échangées sur Binance (volume USDT moyen sur 30 jours)
     à une date de référence fixe, hors BTC, stablecoins et jetons à levier. Inclut les
     paires retirées depuis. Calculé en phase 1 à partir des archives, pas de mémoire.
   date_reference_crypto: 2020-01-01   # A VALIDER (voir docs/points_ouverts_phase0.md, P11)
-  crypto: []                           # rempli par la règle ci-dessus en phase 1
+  crypto:                              # résultat de la règle (rang 1 à 10 des éligibles)
+    - {symbole: ETH/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: MATIC/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: BNB/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: TRX/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: XRP/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: EOS/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: BCH/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: LTC/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: VET/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
+    - {symbole: LINK/USDT, classe: crypto, profil: crypto_4h, source: binance, date_cotation: null}
   etf:
     # Proposition : classes d'actifs larges et liquides, cotées avant 2008 (à vérifier).
     - {symbole: QQQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}

@@ -81,6 +81,798 @@
    "resolue": true
   },
   {
+   "actif": "ETH/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2017-09-15T12:00:00+00:00",
+   "fin": "2017-09-15T12:00:00+00:00",
+   "detail": "log-rendement clôture +0.275",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "GAP_OUVERTURE",
+   "debut": "2017-08-22T04:00:00+00:00",
+   "fin": "2017-08-22T04:00:00+00:00",
+   "detail": "log-écart ouverture/clôture précédente -0.664",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2017-09-06T16:00:00+00:00",
+   "fin": "2017-09-06T16:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2018-02-08T04:00:00+00:00",
+   "fin": "2018-02-09T04:00:00+00:00",
+   "detail": "7 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "ETH/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-05-21T00:00:00+00:00",
+   "fin": "2019-05-21T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.367",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-05-21T16:00:00+00:00",
+   "fin": "2019-05-21T16:00:00+00:00",
+   "detail": "log-rendement clôture -0.321",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-05-23T00:00:00+00:00",
+   "fin": "2019-05-23T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.272",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-08-05T16:00:00+00:00",
+   "fin": "2019-08-05T16:00:00+00:00",
+   "detail": "log-rendement clôture +0.251",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-12-10T00:00:00+00:00",
+   "fin": "2019-12-10T00:00:00+00:00",
+   "detail": "log-rendement clôture -0.691",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T08:00:00+00:00",
+   "fin": "2020-03-12T08:00:00+00:00",
+   "detail": "log-rendement clôture -0.274",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T20:00:00+00:00",
+   "fin": "2020-03-12T20:00:00+00:00",
+   "detail": "log-rendement clôture -0.278",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2019-04-26T12:00:00+00:00",
+   "fin": "2019-04-26T12:00:00+00:00",
+   "detail": "mèche basse +0.000, haute +0.513 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2019-12-10T00:00:00+00:00",
+   "fin": "2019-12-10T00:00:00+00:00",
+   "detail": "mèche basse -0.423, haute +0.017 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2021-05-19T12:00:00+00:00",
+   "fin": "2021-05-19T12:00:00+00:00",
+   "detail": "mèche basse -0.705, haute +0.092 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "MATIC/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T20:00:00+00:00",
+   "fin": "2020-03-12T20:00:00+00:00",
+   "detail": "log-rendement clôture -0.258",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "GAP_OUVERTURE",
+   "debut": "2017-11-06T04:00:00+00:00",
+   "fin": "2017-11-06T04:00:00+00:00",
+   "detail": "log-écart ouverture/clôture précédente -0.268",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2017-11-06T00:00:00+00:00",
+   "fin": "2017-11-06T00:00:00+00:00",
+   "detail": "mèche basse -1.099, haute +0.057 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2018-01-16T08:00:00+00:00",
+   "fin": "2018-01-16T08:00:00+00:00",
+   "detail": "mèche basse -0.472, haute +0.009 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2018-02-08T04:00:00+00:00",
+   "fin": "2018-02-09T04:00:00+00:00",
+   "detail": "7 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BNB/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T08:00:00+00:00",
+   "fin": "2020-03-12T08:00:00+00:00",
+   "detail": "log-rendement clôture -0.292",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2024-12-03T20:00:00+00:00",
+   "fin": "2024-12-03T20:00:00+00:00",
+   "detail": "log-rendement clôture +0.349",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "TRX/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-12-24T20:00:00+00:00",
+   "fin": "2020-12-24T20:00:00+00:00",
+   "detail": "log-rendement clôture +0.270",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2021-02-01T12:00:00+00:00",
+   "fin": "2021-02-01T12:00:00+00:00",
+   "detail": "log-rendement clôture -0.376",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2023-07-13T16:00:00+00:00",
+   "fin": "2023-07-13T16:00:00+00:00",
+   "detail": "log-rendement clôture +0.330",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2018-05-04T08:00:00+00:00",
+   "fin": "2018-05-04T08:00:00+00:00",
+   "detail": "mèche basse +0.000, haute +0.493 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2025-10-10T20:00:00+00:00",
+   "fin": "2025-10-10T20:00:00+00:00",
+   "detail": "mèche basse -0.636, haute +0.008 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "XRP/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2021-05-11T12:00:00+00:00",
+   "fin": "2021-05-11T12:00:00+00:00",
+   "detail": "log-rendement clôture +0.355",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2021-05-19T12:00:00+00:00",
+   "fin": "2021-05-19T12:00:00+00:00",
+   "detail": "mèche basse -0.410, haute +0.019 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "EOS/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "BCH/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T08:00:00+00:00",
+   "fin": "2020-03-12T08:00:00+00:00",
+   "detail": "log-rendement clôture -0.319",
+   "resolue": true
+  },
+  {
+   "actif": "BCH/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2021-05-19T12:00:00+00:00",
+   "fin": "2021-05-19T12:00:00+00:00",
+   "detail": "mèche basse -0.485, haute +0.256 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "BCH/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2025-10-10T20:00:00+00:00",
+   "fin": "2025-10-10T20:00:00+00:00",
+   "detail": "log-rendement clôture -0.269",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2025-10-10T20:00:00+00:00",
+   "fin": "2025-10-10T20:00:00+00:00",
+   "detail": "mèche basse -0.609, haute +0.007 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2018-02-08T04:00:00+00:00",
+   "fin": "2018-02-09T04:00:00+00:00",
+   "detail": "7 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2018-06-26T04:00:00+00:00",
+   "fin": "2018-06-26T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2018-07-04T04:00:00+00:00",
+   "fin": "2018-07-04T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LTC/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-06-25T00:00:00+00:00",
+   "fin": "2019-06-25T00:00:00+00:00",
+   "detail": "log-rendement clôture +0.410",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T08:00:00+00:00",
+   "fin": "2020-03-12T08:00:00+00:00",
+   "detail": "log-rendement clôture -0.287",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T20:00:00+00:00",
+   "fin": "2020-03-12T20:00:00+00:00",
+   "detail": "log-rendement clôture -0.262",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2025-10-10T20:00:00+00:00",
+   "fin": "2025-10-10T20:00:00+00:00",
+   "detail": "log-rendement clôture -0.279",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2021-05-19T12:00:00+00:00",
+   "fin": "2021-05-19T12:00:00+00:00",
+   "detail": "mèche basse -0.835, haute +0.047 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2025-10-10T20:00:00+00:00",
+   "fin": "2025-10-10T20:00:00+00:00",
+   "detail": "mèche basse -0.479, haute +0.004 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "TROU",
+   "debut": "2018-11-14T04:00:00+00:00",
+   "fin": "2018-11-14T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "VET/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2019-06-13T16:00:00+00:00",
+   "fin": "2019-06-13T16:00:00+00:00",
+   "detail": "log-rendement clôture +0.463",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T08:00:00+00:00",
+   "fin": "2020-03-12T08:00:00+00:00",
+   "detail": "log-rendement clôture -0.292",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "ECART_ABERRANT",
+   "debut": "2020-03-12T20:00:00+00:00",
+   "fin": "2020-03-12T20:00:00+00:00",
+   "detail": "log-rendement clôture -0.258",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2020-03-12T08:00:00+00:00",
+   "fin": "2020-03-12T08:00:00+00:00",
+   "detail": "mèche basse -10.064, haute +0.023 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "MECHE_ABERRANTE",
+   "debut": "2025-10-10T20:00:00+00:00",
+   "fin": "2025-10-10T20:00:00+00:00",
+   "detail": "mèche basse -0.784, haute +0.010 (log)",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "TROU",
+   "debut": "2019-03-12T04:00:00+00:00",
+   "fin": "2019-03-12T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "TROU",
+   "debut": "2019-05-15T04:00:00+00:00",
+   "fin": "2019-05-15T08:00:00+00:00",
+   "detail": "2 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "TROU",
+   "debut": "2019-08-15T04:00:00+00:00",
+   "fin": "2019-08-15T04:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
+   "actif": "LINK/USDT",
+   "type": "TROU",
+   "debut": "2020-02-19T12:00:00+00:00",
+   "fin": "2020-02-19T12:00:00+00:00",
+   "detail": "1 bougie(s) manquante(s)",
+   "resolue": true
+  },
+  {
    "actif": "QQQ",
    "type": "ECART_ABERRANT",
    "debut": "2001-01-03T00:00:00+00:00",

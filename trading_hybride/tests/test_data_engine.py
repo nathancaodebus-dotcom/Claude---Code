@@ -120,7 +120,7 @@ def _ohlc(n: int = 10) -> pd.DataFrame:
 
 def _controle(df: pd.DataFrame, attendu: pd.DatetimeIndex | None = None) -> list[quality.Anomalie]:
     return quality.controler("X", df, df.index.unique() if attendu is None else attendu, seuil_ecart=0.25,
-                             seuil_gap=0.10, instant_reference=pd.Timestamp("2030-01-01", tz="UTC"),
+                             seuil_gap=0.10, seuil_meche=0.40, instant_reference=pd.Timestamp("2030-01-01", tz="UTC"),
                              pas=calendars.DUREE_4H)
 
 
@@ -129,7 +129,8 @@ def test_serie_propre_sans_anomalie() -> None:
 
 
 @pytest.mark.parametrize("type_attendu", ["DOUBLON", "PRIX_NUL", "OHLC_INCOHERENT", "ECART_ABERRANT",
-                                          "GAP_OUVERTURE", "VOLUME_NUL", "TROU", "BOUGIE_INCOMPLETE"])
+                                          "GAP_OUVERTURE", "MECHE_ABERRANTE", "VOLUME_NUL", "TROU",
+                                          "BOUGIE_INCOMPLETE"])
 def test_chaque_anomalie_injectee_est_detectee(type_attendu: str) -> None:
     df = _ohlc()
     attendu = df.index
@@ -144,6 +145,8 @@ def test_chaque_anomalie_injectee_est_detectee(type_attendu: str) -> None:
         df.loc[t, ["open", "high", "low", "close"]] = [100.0, 200.0, 100.0, 200.0]
     elif type_attendu == "GAP_OUVERTURE":
         df.loc[t, ["open", "low"]] = [80.0, 80.0]
+    elif type_attendu == "MECHE_ABERRANTE":
+        df.loc[t, "low"] = 0.0001          # cas réel LINK/USDT 2020-03-12
     elif type_attendu == "VOLUME_NUL":
         df.loc[t, "volume"] = 0.0
     elif type_attendu == "TROU":

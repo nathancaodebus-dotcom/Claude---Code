@@ -17,7 +17,7 @@ import pandas as pd
 import yaml
 
 TypeAnomalie = Literal[
-    "DOUBLON", "NON_TRIE", "PRIX_NUL", "OHLC_INCOHERENT", "ECART_ABERRANT", "GAP_OUVERTURE",
+    "DOUBLON", "NON_TRIE", "PRIX_NUL", "OHLC_INCOHERENT", "ECART_ABERRANT", "GAP_OUVERTURE", "MECHE_ABERRANTE",
     "VOLUME_NUL", "TROU", "HORS_CALENDRIER", "BOUGIE_INCOMPLETE",
 ]
 # Une bougie incomplète est toujours retirée automatiquement : information, pas blocage.
@@ -77,7 +77,7 @@ def _plages(index: pd.DatetimeIndex, pas: pd.Timedelta | None) -> list[tuple[pd.
 
 
 def controler(actif: str, df: pd.DataFrame, attendu: pd.DatetimeIndex, *, seuil_ecart: float,
-              seuil_gap: float, instant_reference: pd.Timestamp, pas: pd.Timedelta | None) -> list[Anomalie]:
+              seuil_gap: float, seuil_meche: float = float("inf"), instant_reference: pd.Timestamp, pas: pd.Timedelta | None) -> list[Anomalie]:
     """Contrôle une série OHLCV horodatée (colonnes open/high/low/close/volume/cloture_a, index = clé de bougie).
 
     `attendu` : index des bougies que le calendrier prévoit. `pas` : durée entre deux bougies (None pour les ETF,
@@ -112,6 +112,11 @@ def controler(actif: str, df: pd.DataFrame, attendu: pd.DatetimeIndex, *, seuil_
         add("ECART_ABERRANT", t, t, f"log-rendement clôture {r[t]:+.3f}")
     for t in d.index[g.abs() > seuil_gap]:
         add("GAP_OUVERTURE", t, t, f"log-écart ouverture/clôture précédente {g[t]:+.3f}")
+    with np.errstate(divide="ignore", invalid="ignore"):
+        mb = np.log(d["low"] / d[["open", "close"]].min(axis=1))
+        mh = np.log(d["high"] / d[["open", "close"]].max(axis=1))
+    for t in d.index[(mb.abs() > seuil_meche) | (mh.abs() > seuil_meche)]:
+        add("MECHE_ABERRANTE", t, t, f"mèche basse {mb[t]:+.3f}, haute {mh[t]:+.3f} (log)")
     vol = d["volume"]
     for debut, fin, n in _plages(d.index[(vol.isna()) | (vol <= 0)], pas):
         add("VOLUME_NUL", debut, fin, f"{n} bougie(s) sans volume")

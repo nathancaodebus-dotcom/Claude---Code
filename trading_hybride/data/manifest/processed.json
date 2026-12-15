@@ -1,4 +1,20 @@
 {
+  "BCH/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "b9183c65c23f4b4a9053d9100985acd8274fee3787ba50d4b7124e18a931849f",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/BCH_USDT.parquet",
+    "lignes": 15441,
+    "premiere": "2019-11-28 08:00:00+00:00"
+  },
+  "BNB/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "596575c4cf735035afb6b1a3b49bd8daedb8a005351805f6a804b412f9c7f3af",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/BNB_USDT.parquet",
+    "lignes": 19940,
+    "premiere": "2017-11-06 00:00:00+00:00"
+  },
   "BTC/USDT": {
     "derniere": "2026-12-14 20:00:00+00:00",
     "empreinte_contenu": "33e0ffc8d8bb1569413c892566e0020b5b906dac22e03e8dfbc87eb56efd3b81",
@@ -9,7 +25,7 @@
   },
   "CHF=X": {
     "derniere": "2026-12-15 00:00:00",
-    "empreinte_contenu": "672b32fe9f76905996bcf988a8d2641b27b1816dff5d7d45781127953c768a83",
+    "empreinte_contenu": "e39757a82b62a88eb383ace1f61e04712df44f3593231f3ff422f2aa0e554b6c",
     "entrees_bloquees": false,
     "fichier": "processed/reference_1d/CHF_X.parquet",
     "lignes": 6044,
@@ -17,7 +33,7 @@
   },
   "DBC": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "a3b524218ccd08b93e09491ace0d784ad278963320b2974f9054ce5f43511f74",
+    "empreinte_contenu": "1b7c6b2ec0b47acdb59495d304ca410e84082d398bbe38b781916c552ee92542",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/DBC.parquet",
     "lignes": 5247,
@@ -25,7 +41,7 @@
   },
   "EEM": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "4049ed43957274fc791e9ae66b5b0679be8362c6dab16edd601e593d830e29af",
+    "empreinte_contenu": "663ba30145e4105f1f02e4169f34521985198c15ee4b9def53b5dbc22595a13a",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/EEM.parquet",
     "lignes": 5956,
@@ -33,11 +49,27 @@
   },
   "EFA": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "8643e3a8caf96e56cc464c783c939afe1b301c18b6eedbbfbf9c0a9ac266d2f9",
+    "empreinte_contenu": "3419d3a1ff4dde415fd3d343c686f2d63077601fe383b3617dd0587404e2110f",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/EFA.parquet",
     "lignes": 6362,
     "premiere": "2001-08-27 00:00:00"
+  },
+  "EOS/USDT": {
+    "derniere": "2025-05-26 00:00:00+00:00",
+    "empreinte_contenu": "cb701f035bb7cea0bcadc5c408906905019c88f14a6d9b11b447b946fcaaf3d1",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/EOS_USDT.parquet",
+    "lignes": 15321,
+    "premiere": "2018-05-28 04:00:00+00:00"
+  },
+  "ETH/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "a14c8fcdf704c75bdc02593f9f7012d7311fa290c56e59538e33629f1ddccca8",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/ETH_USDT.parquet",
+    "lignes": 20424,
+    "premiere": "2017-08-17 04:00:00+00:00"
   },
   "GLD": {
     "derniere": "2026-12-14 00:00:00",
@@ -49,7 +81,7 @@
   },
   "IEF": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "1cabd388c40e070b41091ad8bd26ac8f6af77907b57fc71a47d0d2c65bf5ec77",
+    "empreinte_contenu": "a1c1c91716b6fd3772f49eedeff8d21e0e8a8451f1e3cda8d80ad7212f665527",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/IEF.parquet",
     "lignes": 6134,
@@ -57,15 +89,39 @@
   },
   "IWM": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "2e3dfda19386e5f4271ceb0b93d70f846374f05cc10723678c472019e8734ef5",
+    "empreinte_contenu": "775dc0123d65e378ae396a8134a051eb49a81380151a3031896e57cb9b800072",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/IWM.parquet",
     "lignes": 6677,
     "premiere": "2000-05-26 00:00:00"
   },
+  "LINK/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "ad5732301ba642fba49f752bad30385567ab93c4c582b5808bb54c587a189a1e",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/LINK_USDT.parquet",
+    "lignes": 17333,
+    "premiere": "2019-01-16 08:00:00+00:00"
+  },
+  "LTC/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "d019d037db4f9e2a3d5894fd32cf82b19725da39b654c29799163cea2068506b",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/LTC_USDT.parquet",
+    "lignes": 19718,
+    "premiere": "2017-12-13 00:00:00+00:00"
+  },
+  "MATIC/USDT": {
+    "derniere": "2024-09-10 00:00:00+00:00",
+    "empreinte_contenu": "10ecf1ac4c377a13b7db97419794ce8391fc5c43ce01ea1d7c2d6aa54b93f224",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/MATIC_USDT.parquet",
+    "lignes": 11778,
+    "premiere": "2019-04-26 12:00:00+00:00"
+  },
   "QQQ": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "4b255156762804d5971981b8c40ffb5a85903b93606cdda9be9ca10fc19d084a",
+    "empreinte_contenu": "fbbf6059feeb2368956a23037fdcc487883514868fbde746e1f4b26fffbf0a4b",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/QQQ.parquet",
     "lignes": 6985,
@@ -73,7 +129,7 @@
   },
   "SPY": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "214183b3af60afa49803741c027dc801ec24b2483eb027a5c83623e4d2a116ac",
+    "empreinte_contenu": "2f379d5acecd212494ad945d03f17ece800d54177bbec5938df82df7bba82b24",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/SPY.parquet",
     "lignes": 8527,
@@ -81,15 +137,31 @@
   },
   "TLT": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "0343ff47cc0b3779210120ed02ec2c519d22914c348e9287baf2ff227296cf2c",
+    "empreinte_contenu": "93814e3b00f37a219fbffb3e3a90eb1ac93e2ec8a078ed2612d469a2bc94c983",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/TLT.parquet",
     "lignes": 6134,
     "premiere": "2002-07-30 00:00:00"
   },
+  "TRX/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "9b61e1b539b6b627667019f43cf3483f7aba327af539b8e6651a4945b2ec92c2",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/TRX_USDT.parquet",
+    "lignes": 18643,
+    "premiere": "2018-06-11 08:00:00+00:00"
+  },
+  "VET/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "5ab1038f66a4d80ec073b260f01f4c059e09931d672380e7fb0e8d7cdbc2ec0d",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/VET_USDT.parquet",
+    "lignes": 18383,
+    "premiere": "2018-07-25 04:00:00+00:00"
+  },
   "VNQ": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "2047a8504b58449eee66d7fc57a198a52077e1990ad827c964ea3c8f9232dd2b",
+    "empreinte_contenu": "6abaa40fcaae0b86aecbe23e4f0e05a1e17caebb600475fc3cdb9ac41530eabe",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/VNQ.parquet",
     "lignes": 5588,
@@ -97,11 +169,19 @@
   },
   "XLE": {
     "derniere": "2026-12-14 00:00:00",
-    "empreinte_contenu": "3f1aba016fd801eee178e75e490e29abd2b6b9dc594e2232d624390f49bf3f17",
+    "empreinte_contenu": "6a176e335495ff12788b43ad950748fba1ed978bd04422f237b4267a00985ec4",
     "entrees_bloquees": false,
     "fichier": "processed/etf_1d/XLE.parquet",
     "lignes": 7037,
     "premiere": "1998-12-22 00:00:00"
+  },
+  "XRP/USDT": {
+    "derniere": "2026-12-14 20:00:00+00:00",
+    "empreinte_contenu": "96f9fe5a188478b1ea5edbd10abc51c9f036d636591f03ed9cffac007d30254d",
+    "entrees_bloquees": false,
+    "fichier": "processed/crypto_4h/XRP_USDT.parquet",
+    "lignes": 18871,
+    "premiere": "2018-05-04 08:00:00+00:00"
   },
   "^IRX": {
     "derniere": "2026-12-14 00:00:00",

@@ -348,6 +348,7 @@ class Disponibilite(_Strict):
 class Controles(_Strict):
     ecart_aberrant_log: dict[str, float]
     gap_ouverture_log: dict[str, float]
+    meche_aberrante_log: dict[str, float]
     serie_reference_ecart_log: float = Field(gt=0)
 
 

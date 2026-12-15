@@ -24,6 +24,9 @@ controles:
   gap_ouverture_log:             # |log(O_t / C_t-1)| au-delà = anomalie à examiner
     crypto_4h: 0.10
     etf_1d: 0.15
+  meche_aberrante_log:          # |log(L / min(O,C))| ou |log(H / max(O,C))| au-delà = anomalie à examiner
+    crypto_4h: 0.40              # AJOUTÉ le 2026-12-15 après la découverte d'un plus bas à 0,0001 sur LINK
+    etf_1d: 0.20                 # (12/03/2020) ; contrôle de qualité, n'affecte aucune règle de trading
   serie_reference_ecart_log: 0.10   # USD/CHF : variation journalière
 
 univers_crypto:
