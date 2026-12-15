@@ -1,0 +1,16 @@
+# config/costs.yaml - Section 4.2. Coûts ALLER-RETOUR tout compris (frais + slippage), fraction du prix.
+# Valeurs de départ prudentes. A remplacer par les frais réels mesurés (phase 3 / phase 6).
+multiplicateur_test_stress: 2.0     # chaque test est refait avec des coûts doublés (porte 2e)
+
+par_broker:
+  binance_spot:
+    defaut_aller_retour: 0.0030     # BTC : 0,30 % aller-retour (cahier des charges)
+    pas_quantite: 0.00001           # A VERIFIER via l'API markets (phase 1) - par symbole
+    notionnel_min_usd: 10.0         # A VERIFIER via l'API markets (phase 1) - par symbole
+    surcharges: {}                  # ex. {"DOGE/USDT": 0.0040} si spread plus large
+  etf_us:
+    defaut_aller_retour: 0.0010     # HYPOTHESE prudente (commission + spread SPY). A VERIFIER (8.1)
+    pas_quantite: 1.0               # actions entières par défaut (fractions selon broker)
+    notionnel_min_usd: 1.0
+    retenue_dividendes: 0.15        # retenue US pour résident suisse avec W-8BEN - A VERIFIER (8.1)
+    surcharges: {}

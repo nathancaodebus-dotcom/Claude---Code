@@ -1,0 +1,33 @@
+# config/assets.yaml - Section 1.2.
+# Actifs TRADES : BTC/USDT 4h et SPY 1d. Rien d'autre en V1.
+# Panier d'observation : PROPOSITION, non gelée. Dates de cotation à établir en phase 1
+# à partir de la première bougie disponible (jamais devinées). gele_le reste null tant que
+# l'utilisateur n'a pas validé la liste ; le code de la phase 2 refusera de tourner si null.
+trades:
+  - {symbole: BTC/USDT, classe: crypto, profil: crypto_4h, source: binance, broker: binance_spot}
+  - {symbole: SPY, classe: etf, profil: etf_1d, source: yahoo, broker: etf_us}
+
+panier_observation:
+  gele_le: null
+  regle_selection_crypto: >-
+    10 paires spot */USDT les plus échangées sur Binance (volume USDT moyen sur 30 jours)
+    à une date de référence fixe, hors BTC, stablecoins et jetons à levier. Inclut les
+    paires retirées depuis. Calculé en phase 1 à partir des archives, pas de mémoire.
+  date_reference_crypto: 2020-01-01   # A VALIDER (voir docs/points_ouverts_phase0.md, P11)
+  crypto: []                           # rempli par la règle ci-dessus en phase 1
+  etf:
+    # Proposition : classes d'actifs larges et liquides, cotées avant 2008 (à vérifier).
+    - {symbole: QQQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: IWM, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: EFA, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: EEM, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: TLT, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: IEF, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: GLD, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: DBC, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: VNQ, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+    - {symbole: XLE, classe: etf, profil: etf_1d, source: yahoo, date_cotation: null}
+
+references:
+  taux_sans_risque: {serie: "T-bill US 3 mois", source: null}   # source à valider (P9)
+  change_usd_chf: {serie: "USD/CHF quotidien", source: null}    # source à valider (P9)

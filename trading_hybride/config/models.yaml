@@ -1,0 +1,26 @@
+# config/models.yaml - Sections 5.5 et 6.2.
+# Une date introuvable est notée null (= INCONNU = traité comme CONTAMINE). Jamais devinée.
+# Une date renseignée doit citer sa source et sa date de vérification.
+critique:
+  modele: claude-opus-5-5
+  alternatives: [claude-sonnet-5-5, claude-haiku-5-5]
+  max_tokens: 1024
+post_mortem:
+  modele: claude-haiku-5-5
+
+modeles:
+  claude-opus-5-5:
+    fin_donnees_entrainement: null    # A VERIFIER en phase 4 sur la documentation officielle Anthropic
+    date_sortie_publique: null        # A VERIFIER en phase 4
+    source: null
+    verifie_le: null
+  claude-sonnet-5-5:
+    fin_donnees_entrainement: null
+    date_sortie_publique: null
+    source: null
+    verifie_le: null
+  claude-haiku-5-5:
+    fin_donnees_entrainement: null
+    date_sortie_publique: null
+    source: null
+    verifie_le: null

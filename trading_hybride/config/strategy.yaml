@@ -1,0 +1,17 @@
+# config/strategy.yaml - Hypothèse 01 (docs/hypothese_01.md). Grille FIGEE : 9 combinaisons par actif.
+# N'ajouter aucune valeur sans accord écrit (section 1.3) ; tout ajout compte comme un essai (4.3).
+hypothese_id: H01-breakout-tendance
+version: 1
+profils:
+  crypto_4h:
+    timeframe: 4h
+    ema_longue: 1200
+    atr_periode: 84
+    n_plus_haut: [60, 120, 180]
+    k_atr: [2.5, 3.0, 3.5]
+  etf_1d:
+    timeframe: 1d
+    ema_longue: 200
+    atr_periode: 14
+    n_plus_haut: [20, 50, 100]
+    k_atr: [2.5, 3.0, 3.5]

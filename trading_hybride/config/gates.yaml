@@ -1,0 +1,30 @@
+# config/gates.yaml - Critères chiffrés des portes (copie exécutable de docs/criteres_portes.md).
+# Ne JAMAIS modifier après avoir vu un résultat (R9).
+porte_2:
+  trades_min: 100
+  niveau_confiance_unilateral: 0.95
+  combinaisons_positives_min: 7
+  combinaisons_total: 9
+  dsr_probabilite_min: 0.95
+  meilleurs_trades_retires: 2
+  multiplicateur_couts_stress: 2.0
+porte_3:
+  jours_consecutifs_sans_erreur: 30
+porte_4:
+  situations_stabilite: 30
+  repetitions_stabilite: 5
+  taux_changement_verdict_max: 0.10
+  situations_test_memoire_min: 100
+porte_5:
+  signaux_clotures_min: 200
+  mois_temps_reel_min: 6
+  niveau_confiance_unilateral: 0.95
+  tirages_bras_c_min: 1000
+  centile_bras_c: 0.95
+scorecard:
+  verdicts_clotures_min: 30
+phase_6:
+  mois_paper_min: 6
+  signaux_clotures_min: 200
+  fraction_capital_depart: 0.25
+  mois_palier_min: 3

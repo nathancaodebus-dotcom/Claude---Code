@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Données téléchargées : immuables, hors Git (empreintes versionnées dans data/manifest)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Secrets : jamais dans le dépôt
+.env
+.env.*
+secrets/
+*.key
+# Etat local reconstructible
+state/*.sqlite
+*.egg-info/

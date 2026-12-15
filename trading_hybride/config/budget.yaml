@@ -1,0 +1,9 @@
+# config/budget.yaml - Sections 6.2 et 10 (critère d'abandon).
+api_llm:
+  plafond_mensuel_usd: 20.0         # plafond atteint = plus d'appels = NO_TRADE dans le bras B
+  delai_max_secondes: 60
+  reprises: 2
+  reprises_espacement_secondes: [5, 20]
+capital:
+  capital_prevu_chf: null           # à fixer par l'utilisateur avant la phase 6
+  cout_annuel_max_fraction: 0.02    # API + données + serveur > 2 % du capital engagé = abandon

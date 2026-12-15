@@ -1,0 +1,36 @@
+# config/risk.yaml - Section 7. Toute modification = nouveau commit + accord écrit (R9, R10).
+# Fractions du capital (0.005 = 0,5 %).
+mode: PAPER                       # PAPER | LIVE. LIVE exige aussi TRADING_LIVE_CONFIRM (R8).
+
+limites:
+  risque_par_trade: 0.005
+  risque_ouvert_total: 0.010
+  position_max_par_actif: 0.50
+  exposition_totale_max: 0.95
+  levier_max: 1.0
+  distance_min_stop_atr: 1.5      # distance min = max(1.5 x ATR, 1.0 % du prix)
+  distance_min_stop_pct: 0.010
+  cout_max_par_trade_r: 0.10      # aller-retour, frais + slippage, en R
+  correlation_seuil: 0.60
+  correlation_fenetre_jours: 60
+  correlation_facteur: 0.5        # risque du second trade divisé par deux
+
+coupe_circuits:
+  niveau_1:                       # perte journalière (24 h glissantes)
+    perte_24h: 0.025
+    pause_heures: 24
+  niveau_2a:                      # drawdown depuis le plus haut
+    drawdown: 0.08
+    facteur_risque: 0.5
+  niveau_2b:
+    drawdown: 0.12                # clôture ordonnée + passage PAPER + alerte critique
+  niveau_3:                       # dérive
+    premier_controle_trades: 50
+    intervalle_trades: 25
+    k_ecart_type: 2.5
+  niveau_4:
+    perte_cumulee_capital_verse: 0.20   # arrêt définitif en réel
+
+redemarrage:
+  signaux_paper_min: 30
+  facteur_risque_reprise: 0.5

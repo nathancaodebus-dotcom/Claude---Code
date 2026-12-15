@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-hybride"
+version = "0.0.1"
+description = "Système de trading hybride : stratégie quantitative déterministe + LLM en filtre de réduction de risque uniquement."
+requires-python = ">=3.12,<3.14"
+# Versions figées (==). Toute mise à jour = commit dédié + tests verts.
+dependencies = [
+    "pydantic==2.14.4",
+    "pyyaml==6.0.5",
+]
+
+[project.optional-dependencies]
+# Phase 1 - Données
+data = [
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "pyarrow==26.0.1",
+    "duckdb==2.0.1",
+    "ccxt==4.5.97",
+    "yfinance==1.8.0",
+    "exchange-calendars==4.13.4",
+]
+# Phase 2 - Backtest, statistiques, rapport HTML
+backtest = [
+    "scipy==1.18.1",
+    "jinja2==3.1.6",
+    "plotly==7.2.0",
+]
+# Phase 4 - Agent Critique (ne pas installer avant la porte 3)
+llm = [
+    "anthropic==2.21.0",
+]
+dev = [
+    "pytest==9.2.0",
+    "hypothesis==6.174.1",
+    "ruff==0.17.7",
+    "mypy==2.4.1",
+    "types-PyYAML==6.0.12.20261206",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "config*", "data_engine*", "strategy*", "backtest*", "risk*", "execution*",
+    "ledger*", "agents*", "experiments*", "scorecard*", "reports*", "dashboard*",
+]
+
+[tool.setuptools.package-data]
+config = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]

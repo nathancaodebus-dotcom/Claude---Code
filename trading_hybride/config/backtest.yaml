@@ -1,0 +1,13 @@
+# config/backtest.yaml - Section 4.3.
+walk_forward:
+  crypto: {apprentissage_mois: 24, test_mois: 6, pas_mois: 6, premier_test_min: 2019-08-01}
+  etf:    {apprentissage_mois: 60, test_mois: 12, pas_mois: 12}
+  frontiere: cloture_forcee          # cloture_forcee | purge
+  critere_selection_apprentissage: esperance_nette_r   # fixé AVANT les tests (voir P5)
+sous_cle:
+  mois: 12                           # derniers 12 mois, ouverts une seule fois fin phase 2
+bootstrap:
+  tirages: 10000
+  longueur_bloc_jours: 20            # blocs de temps communs à tous les actifs (fixé à l'avance)
+  graine: 20261215
+plafond_hypotheses_projet: 3
