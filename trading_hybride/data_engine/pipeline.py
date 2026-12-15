@@ -4,6 +4,7 @@
     python -m data_engine.pipeline telecharger    # bruts : Binance (archives) + Yahoo (instantané du jour)
     python -m data_engine.pipeline construire     # contrôles + données transformées + empreintes
     python -m data_engine.pipeline reproductibilite  # compare les deux derniers instantanés Yahoo
+    python -m data_engine.pipeline controle-croise   # SPY : Yahoo contre Tiingo (clé requise)
     python -m data_engine.pipeline verifier       # recalcule toutes les empreintes des bruts
 
 Les données transformées sont reconstruites de façon déterministe depuis les bruts : même bruts = mêmes
@@ -258,15 +259,35 @@ def cmd_reproductibilite(cfg: AppConfig, store: RawStore) -> dict[str, Any]:
     return res
 
 
+def cmd_controle_croise(cfg: AppConfig, store: RawStore, symbole: str = "SPY") -> bool:
+    """Porte 1, critère 4 : Yahoo (dernier instantané) contre Tiingo (téléchargé maintenant)."""
+    from data_engine.cross_check import comparer, rapport_markdown
+    from data_engine.sources.tiingo import parse_tiingo, telecharger_tiingo
+
+    _, yahoo = _clients(cfg, store)
+    y, _ = parse_chart(yahoo.dernier_instantane(symbole))
+    instant = pd.Timestamp(dt.datetime.now(dt.UTC))
+    y = y[y.index < instant.tz_localize(None).normalize()]          # séance du jour exclue (incomplète)
+    _, contenu = telecharger_tiingo(store, symbole, y.index.min().date())
+    t = parse_tiingo(contenu)
+    t = t[t.index < instant.tz_localize(None).normalize()]
+    res = comparer(y[["close", "dividend"]], t, cfg.data.controle_croise_spy.ecart_annuel_max_points)
+    cible = DOCS / "rapports_portes" / f"controle_croise_{symbole}.md"
+    cible.write_text(rapport_markdown(symbole, "Yahoo", "Tiingo", res), encoding="utf-8")
+    print(f"{symbole} : {'CONFORME' if res.conforme else 'NON CONFORME'} ; rapport {cible}")
+    return res.conforme
+
+
 def cmd_verifier(store: RawStore) -> int:
-    ecarts = store.verifier(SRC_BINANCE) + store.verifier(SRC_YAHOO)
+    ecarts = store.verifier(SRC_BINANCE) + store.verifier(SRC_YAHOO) + store.verifier("tiingo")
     print("bruts intacts" if not ecarts else "\n".join(ecarts))
     return 1 if ecarts else 0
 
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("commande", choices=["univers", "telecharger", "construire", "reproductibilite", "verifier"])
+    p.add_argument("commande", choices=["univers", "telecharger", "construire", "reproductibilite",
+                                             "controle-croise", "verifier"])
     args = p.parse_args(argv)
     cfg, h = charger()
     store = RawStore()
@@ -279,6 +300,8 @@ def main(argv: list[str] | None = None) -> int:
         cmd_construire(cfg, store)
     elif args.commande == "reproductibilite":
         cmd_reproductibilite(cfg, store)
+    elif args.commande == "controle-croise":
+        return 0 if cmd_controle_croise(cfg, store) else 2
     else:
         return cmd_verifier(store)
     return 0

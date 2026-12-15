@@ -225,3 +225,80 @@ def test_duckdb_vues(tmp_path: Path) -> None:
     con = connecter(tmp_path)
     n, actif = con.execute("SELECT count(*), any_value(actif) FROM crypto_4h").fetchone()
     assert (n, actif) == (5, "BTC_USDT")
+
+
+# ------------------------------------------------------------------ Tiingo et contrôle croisé
+def _tiingo_json(lignes: list[tuple[str, float, float, float]]) -> bytes:
+    return json.dumps([{"date": f"{d}T00:00:00.000Z", "close": c, "divCash": dv, "splitFactor": sp,
+                        "open": c, "high": c, "low": c, "volume": 1, "adjClose": c}
+                       for d, c, dv, sp in lignes]).encode()
+
+
+def test_tiingo_ajuste_les_splits_comme_yahoo() -> None:
+    from data_engine.sources.tiingo import parse_tiingo
+
+    # split 2:1 le 2020-01-03 : prix 100 -> 50 ; les valeurs antérieures sont divisées par 2
+    df = parse_tiingo(_tiingo_json([("2020-01-02", 100.0, 1.0, 1.0), ("2020-01-03", 50.0, 0.0, 2.0),
+                                    ("2020-01-06", 51.0, 0.0, 1.0)]))
+    assert df["close"].tolist() == [50.0, 50.0, 51.0]
+    assert df["dividend"].tolist() == [0.5, 0.0, 0.0]
+    assert df.index[0] == pd.Timestamp("2020-01-02")
+
+
+def test_tiingo_reponse_invalide_refusee() -> None:
+    from data_engine.sources.tiingo import parse_tiingo
+
+    with pytest.raises(ValueError):
+        parse_tiingo(b'{"detail": "Invalid token."}')
+    with pytest.raises(ValueError):
+        parse_tiingo(b"[]")
+
+
+def test_tiingo_cle_refusee_aucun_stockage(tmp_path: Path) -> None:
+    from data_engine.sources.tiingo import CleAbsente, telecharger_tiingo
+
+    class Rep:
+        status_code = 401
+        content = b'{"detail": "Please supply a token"}'
+
+    class Session:
+        def get(self, *a: object, **k: object) -> Rep:
+            return Rep()
+
+    store = RawStore(tmp_path)
+    with pytest.raises(CleAbsente):
+        telecharger_tiingo(store, "SPY", dt.date(2020, 1, 1), session=Session())  # type: ignore[arg-type]
+    assert store.manifeste("tiingo") == []
+
+
+def _deux_sources(decalage: float) -> tuple[pd.DataFrame, pd.DataFrame]:
+    idx = pd.bdate_range("2019-12-30", "2021-12-31")
+    close = pd.Series(np.linspace(100, 130, len(idx)), index=idx)
+    div = pd.Series(0.0, index=idx)
+    div.iloc[[50, 300]] = 1.2
+    a = pd.DataFrame({"close": close, "dividend": div})
+    b = a.copy()
+    b.loc[b.index.year == 2021, "close"] *= 1 + decalage   # écart de niveau en 2021 seulement
+    return a, b
+
+
+def test_controle_croise_conforme_et_non_conforme() -> None:
+    from data_engine.cross_check import comparer, rapport_markdown
+
+    a, b = _deux_sources(0.0)
+    r = comparer(a, b, 0.5)
+    assert r.conforme and r.ecart_cloture_max == 0 and len(r.dividendes_differents) == 0
+    a, b = _deux_sources(0.01)        # +1 % en 2021 -> écart de rendement 2021 ≈ 1 point
+    r = comparer(a, b, 0.5)
+    assert not r.conforme
+    assert not bool(r.annuel.loc[2021, "conforme"])
+    assert "NON CONFORME" in rapport_markdown("SPY", "Yahoo", "Tiingo", r)
+
+
+def test_controle_croise_detecte_dividende_different() -> None:
+    from data_engine.cross_check import comparer
+
+    a, b = _deux_sources(0.0)
+    b.iloc[300, b.columns.get_loc("dividend")] = 1.5
+    r = comparer(a, b, 0.5)
+    assert len(r.dividendes_differents) == 1

@@ -66,3 +66,11 @@ Toutes les résolutions sont dans `data/anomalies_resolues.yaml`, chacune justif
 
 ## 7. Ce qui reste supposé [S]
 Le contexte de marché cité dans les justifications (krachs, annonces) vient de connaissances générales et n'a pas été vérifié sur une source externe. Les décisions s'appuient sur ce qui est constaté dans les données (volumes, simultanéité entre actifs, niveaux conservés).
+
+## 8. Décisions du propriétaire (2026-12-15)
+Réponse écrite : « je valide tes propositions, option Tiingo pour SPY ».
+- **D1** : seconde source = Tiingo. Le code est prêt (`data_engine/sources/tiingo.py`, `data_engine/cross_check.py`, commande `python -m data_engine.pipeline controle-croise`, tests hors ligne verts). **En attente de la clé API**, promise pour le soir même. Critère écrit à l'avance et inchangé : écart de rendement total annuel < 0,5 point chaque année (dividendes bruts des deux côtés).
+- **D2** : validée. Règle générale de la section 4.2 sans exception pour les mèches aberrantes. Le cas LINK du 12/03/2020 sera publié à part dans le rapport de phase 2.
+- **D3** : validée. Panier gelé au 2026-12-15 (`config/assets.yaml`).
+
+Statut : **porte 1 en attente du seul critère 4.**
